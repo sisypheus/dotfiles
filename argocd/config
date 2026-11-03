@@ -1,0 +1,13 @@
+contexts:
+- name: localhost:8080
+  server: localhost:8080
+  user: localhost:8080
+current-context: localhost:8080
+prompts-enabled: false
+servers:
+- grpc-web-root-path: ""
+  insecure: true
+  server: localhost:8080
+users:
+- auth-token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJhcmdvY2QiLCJzdWIiOiJhZG1pbjpsb2dpbiIsImV4cCI6MTc1ODc0Mjk1OSwibmJmIjoxNzU4NjU2NTU5LCJpYXQiOjE3NTg2NTY1NTksImp0aSI6ImU2MTY1ODRjLTBlNzYtNDE3Yy05NjJlLWQyM2U5Y2MzMzY3MiJ9._xwATFN2qjiLU1K0xopJyiIKG00Yzz7vcAUZPpiYU68
+  name: localhost:8080
